@@ -1,0 +1,33 @@
+{
+  "name": "jtwenty",
+  "version": "1.0.1",
+  "description": "A publicly accessible tool library containing some high-level utility functions to assist in development.",
+  "main": "lib/index.js",
+  "files": [
+    "lib",
+    "package.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "babel src --out-dir lib --extensions .js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "utils",
+    "promise",
+    "async",
+    "clone",
+    "lock"
+  ],
+  "author": "ChenXumo <18355166052@163.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YQK3189058235/jtwenty-utils.git"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.28.3",
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5"
+  }
+}
